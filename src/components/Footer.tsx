@@ -139,7 +139,7 @@ export const Footer: React.FC = () => {
                 <Twitter className="w-4 h-4" />
               </a>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/west.ward.m/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
